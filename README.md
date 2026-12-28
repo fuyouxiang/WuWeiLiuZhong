@@ -4,7 +4,9 @@
 
 [![主教学楼、东门、教室、半边楼、南窗和操场的三维渲染图](./preview.jpg)](https://fuyouxiang.github.io/WuWeiLiuZhong/)
 
-一位 2006 年入学、2012 年毕业的校友，想再从主教学楼三层西侧的教室往外看一眼。南窗正对着新教学楼，左边是东门，右边是半边楼，往下能看到升旗台。
+一位 2006 年入学、2012 年毕业的校友，想再从主教学楼三层西侧的教室往外看一眼。南窗正对着[新教学楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight0)，左边是[东门](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight1)，右边是[半边楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight2)，往下能看到[升旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight3)。
+
+打开 [从东门走回教室](https://fuyouxiang.github.io/WuWeiLiuZhong/#walk-window) 或 [从主楼走到操场](https://fuyouxiang.github.io/WuWeiLiuZhong/#walk-track)，可以沿途自动漫游。
 
 ## 怎么逛
 
