@@ -11,15 +11,15 @@
 <meta property="og:image:alt" content="武威六中圆顶主楼、东门、三楼教室、半边楼、南窗与操场的三维复原图"/>
 <meta name="theme-color" content="#153f38"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23163e34'/%3E%3Cpath d='M6 35h36M10 35V20h9V15h10v5h9v15M18 35V15a6 6 0 0 1 12 0v20M23 19v11M26 19v11' fill='none' stroke='%23f6d08c' stroke-width='2'/%3E%3C/svg%3E"/>
-  <script type="module" crossorigin src="./assets/index-IKVb5rET.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Rsqbvzn_.css">
+  <script type="module" crossorigin src="./assets/index-DZsrUo6G.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DMw3J76k.css">
 </head>
 <body>
 <canvas id="view" tabindex="0" aria-label="武威六中老校区，拖动环视，使用 WASD 步行"></canvas>
 <div id="hud">
 <header><button id="home" title="返回东大门"><svg class="logo" viewBox="0 0 58 52" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M2 45h54M5 42V21h10v-5h6M53 42V21H43v-5h-6M18 42V14h4a7 7 0 0 1 14 0h4v28M22 14h14M25 15v27m8-27v27M28 32h2v9M28 19h2v9M8 26h7M8 31h7M8 36h7M43 26h7M43 31h7M43 36h7M21 19v16m16-16v16M25 14q4-13 8 0"/></svg><span><b>武威六中 <i>2012</i></b><small>甘肃 · 凉州 　老校区漫游</small></span></button>
 <nav id="tools"><button id="air" title="鸟瞰校园 (B)"></button><button id="story" title="复原档案 (I)"></button><button id="share" title="分享当前视角"></button><button id="help" title="操作说明 (?)"></button><button id="clear" title="隐藏界面 (H)"></button></nav></header>
-<div id="guide"></div>
+<div id="guide"></div><div id="classroom"></div><div id="observatory" aria-live="polite"></div>
 <div id="compass" aria-label="方位"><div><i>北</i><svg viewBox="0 0 40 40"><path d="M20 1 28 21 20 17 12 21Z" fill="#ffb875"/><path d="M20 39 28 19 20 23 12 19Z" fill="#fff"/></svg></div></div>
 <div id="stick" aria-label="移动摇杆"><span></span></div>
 <div id="place"><div id="loc"><span id="serial"></span><span id="area"></span></div><div class="spot"><h1 id="title"></h1><button id="prev" aria-label="上一处"></button><button id="next" aria-label="下一处"></button></div><div id="caption"></div></div>
@@ -30,6 +30,11 @@
 <button id="back" aria-label="显示界面" hidden></button>
 <div id="toast" role="status"></div>
 <dialog id="panel"><div class="panelTitle"><h2></h2><button id="close" aria-label="关闭"></button></div><div id="content"></div></dialog>
+<dialog id="eyepiece" aria-label="月面模拟观测">
+ <div class="ocularTitle"><b>月面 · 模拟观测</b><button>离开目镜　×</button></div>
+ <div id="pupil"><canvas width="1152" height="1152" aria-label="月球正面，拖动查看细节"></canvas></div>
+ <div class="ocularControl"><label>放大<input type="range" min="1" max="3" value="1" step=".1" aria-label="月面放大倍数"/><output>1.0×</output></label><small>拖动查看月面　·　NASA / GSFC / ASU</small></div>
+</dialog>
 <div id="load"><div><div class="rule"></div><small>甘 肃　 ·　 武 威</small><h2>武威六中</h2><i>二〇一二年 · 初夏</i><progress max="1" value="0.03"></progress><p>正在打开老校区</p></div></div>
 <noscript>请开启 JavaScript，在支持 WebGL 2 的浏览器中漫游。</noscript>
 </body></html>
