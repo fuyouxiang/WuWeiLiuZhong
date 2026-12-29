@@ -28,7 +28,7 @@
 
 兴胜路 25 号是搬迁前六中的校址。沿用校友提供的现武威十九中所在位置，对照 2011 年夏、2012 年秋两期影像，实验楼南面中部退进，西侧有窄凸部，东段较宽。宿舍沿东西向展开，在靠街的东端向南折出，形成 L 形。确切尺寸、楼层与室内格局仍待考。沿街四处视角参考校友提供的街景截图，拍摄年份不详。树池、交通设施与车辆均作示意。
 
-校友记得南端新教学楼后来划出校园，附近新修了一条路。2012 年场景中，广场一直通到南楼。南楼东侧有[上锁的铁门](https://fuyouxiang.github.io/WuWeiLiuZhong/#bikelock)。出东大门后往南走，从[推车小门](https://fuyouxiang.github.io/WuWeiLiuZhong/#bikegate)进入[四排自行车棚](https://fuyouxiang.github.io/WuWeiLiuZhong/#bikes)，[棚内中道](https://fuyouxiang.github.io/WuWeiLiuZhong/#bikelane)贯通东西。车棚西侧的隔栏为推测。
+校友记得南端新教学楼后来划出校园，附近新修了一条路。从[南楼与车棚鸟瞰](https://fuyouxiang.github.io/WuWeiLiuZhong/#southwings)看，2012 年场景中的广场一直通到南楼。南楼东侧有[上锁的铁门](https://fuyouxiang.github.io/WuWeiLiuZhong/#bikelock)。出东大门后往南走，从[推车小门](https://fuyouxiang.github.io/WuWeiLiuZhong/#bikegate)进入[四排自行车棚](https://fuyouxiang.github.io/WuWeiLiuZhong/#bikes)，[棚内中道](https://fuyouxiang.github.io/WuWeiLiuZhong/#bikelane)贯通东西。车棚西侧的隔栏为推测。
 
 ## 从操场回望宿舍楼
 
@@ -41,7 +41,7 @@
 - 电脑按 **W A S D** 或方向键行走，拖动环视，按住 **Shift** 快走。**M** 打开地图，**B** 鸟瞰，**H** 隐藏界面。
 - 手机上用左下角摇杆走动，拖动画面转向。鸟瞰时单指平移，双指旋转和缩放。电脑左键拖动旋转，右键、中键或 Shift 加左键拖动平移，滚轮缩放。W 朝镜头前方移动，D 向镜头右侧移动。
 - 选择 **路线**，可以从东门一路上楼走到南窗，也可以从主楼出发，经过实验楼、食堂、宿舍和篮球场去操场。途中可以暂停或自己接着走。
-- **地图** 提供 60 个地点和 7 个鸟瞰视角。**分享视角** 可复制当前位置和朝向。若无法启用 WebGL 2，可通过地图、南窗方向键和鸟瞰按钮浏览 72 张静态渲染图。
+- **地图** 提供 60 个地点和 8 个鸟瞰视角。**分享视角** 可复制当前位置和朝向。若无法启用 WebGL 2，可通过地图、南窗方向键和鸟瞰按钮浏览 73 张静态渲染图。
 
 ## 这座校园有多接近 2012 年
 
