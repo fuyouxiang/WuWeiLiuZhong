@@ -14,11 +14,17 @@
 
 从[中央宽梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#central)上到半层平台，任选一侧窄梯折返。上到二楼后，继续从中间上。三楼中央楼梯旁有[小办公室](https://fuyouxiang.github.io/WuWeiLiuZhong/#small)，走廊两头都能[透窗看出去](https://fuyouxiang.github.io/WuWeiLiuZhong/#endwindow)。
 
-走到[高三8班门外](https://fuyouxiang.github.io/WuWeiLiuZhong/#inner)，抬头能看到两扇[暗红色金属门](https://fuyouxiang.github.io/WuWeiLiuZhong/#metal)之间的一扇窄长高窗。进门后，沿窗边过道[转身看两扇门](https://fuyouxiang.github.io/WuWeiLiuZhong/#doors)。两侧课桌分别贴着窗墙和走廊墙。最后一排靠外窗的[值日角](https://fuyouxiang.github.io/WuWeiLiuZhong/#duty)只放垃圾桶、水桶、五把扫帚和两把拖把。[多媒体讲桌](https://fuyouxiang.github.io/WuWeiLiuZhong/#podium)和脚下的长地台都偏向外窗，上方悬着一台大头电视。
+走到[高三8班门外](https://fuyouxiang.github.io/WuWeiLiuZhong/#inner)，抬头能看到两扇[暗红色金属门](https://fuyouxiang.github.io/WuWeiLiuZhong/#metal)之间的一处窄长的双扇高窗。进门后，沿窗边过道[转身看两扇门](https://fuyouxiang.github.io/WuWeiLiuZhong/#doors)。两侧课桌分别贴着窗墙和走廊墙。最后一排靠外窗的[值日角](https://fuyouxiang.github.io/WuWeiLiuZhong/#duty)只放垃圾桶、水桶、五把扫帚和两把拖把。[多媒体讲桌](https://fuyouxiang.github.io/WuWeiLiuZhong/#podium)和脚下的长地台都偏向外窗，上方悬着一台大头电视。
 
 面向黑板，从窗边起依次是两人、过道、四人、过道、两人。校友记得每排八人，模型先按八排布置。点击座位可以坐下，按 Esc 或选“回到过道”即可起身。三楼楼梯口向西，南侧依次是高三9班、8班、7班，北侧是10班和6班。南侧面西听课，北侧面东。
 
 六楼会议区旁的铁门在回忆中通常上锁。漫游中可以点击“开启天文台”，沿梯登顶，再选“开启观测窗”和“目镜观月”。望远镜参考校园实拍，观月为模拟体验。
+
+## 从教室回到街上
+
+[从讲台回看教室](https://fuyouxiang.github.io/WuWeiLiuZhong/#teacher)时，墙上有方钟、地图、通知栏和画框。横梁下是双管吊灯，靠窗一侧留有蓝窗帘。高三8班按八排试排，末排椅背离墙裙约 83 厘米，粉笔槽向外突出后，水平投影还剩约 64 厘米。这是模型中的间隔。字画、课表和板书重新绘制，教室保留日常上课时的布置。
+
+[东门对街](https://fuyouxiang.github.io/WuWeiLiuZhong/#shops)临街是两段白砖拱窗店铺，巷口后面是住宅。往北走，才到斜对面的[植物园西门](https://fuyouxiang.github.io/WuWeiLiuZhong/#garden)。[北墙外](https://fuyouxiang.github.io/WuWeiLiuZhong/#northwalk)是步道、绿带和马路。厂房在[操场西侧](https://fuyouxiang.github.io/WuWeiLiuZhong/#brewery)。[古钟楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#bell)与[南侧家属院](https://fuyouxiang.github.io/WuWeiLiuZhong/#housing)可从空中看。街区按历史影像估排，建筑用途、层数、招牌和树木细节含推测。
 
 ## 沿兴胜路看两栋北楼
 
@@ -38,17 +44,25 @@
 
 ## 怎么逛
 
+打开网页从东门步行。**地点导览** 可按区域浏览，也可以搜“高三八班”“食堂”“天文台”。切到 **鸟瞰** 后，点楼会高亮并列出可去的地方。点中具体地点才会落地。直接选 **步行** 可回到原来的位置、座位和朝向。
+
 - 电脑按 **W A S D** 或方向键行走，拖动环视，按住 **Shift** 快走。**M** 打开地图，**B** 鸟瞰，**H** 隐藏界面。
 - 手机上用左下角摇杆走动，拖动画面转向。鸟瞰时单指平移，双指旋转和缩放。电脑左键拖动旋转，右键、中键或 Shift 加左键拖动平移，滚轮缩放。W 朝镜头前方移动，D 向镜头右侧移动。
 - 选择 **路线**，可以从东门一路上楼走到南窗，也可以从主楼出发，经过实验楼、食堂、宿舍和篮球场去操场。途中可以暂停或自己接着走。
-- **地图** 提供 60 个地点和 8 个鸟瞰视角。**分享视角** 可复制当前位置和朝向。若无法启用 WebGL 2，可通过地图、南窗方向键和鸟瞰按钮浏览 73 张静态渲染图。
+- **地图** 提供 61 个地点和 8 个鸟瞰视角。**分享视角** 可复制当前位置和朝向。若无法启用 WebGL 2，可通过地图、南窗方向键和鸟瞰按钮浏览 74 张静态渲染图。
 
 ## 这座校园有多接近 2012 年
 
 这里重建的是搬迁前的兴胜路校区。2012 年的南端新教学楼保留在模型中。西侧老教学楼、办公楼和半边楼是同一栋。建筑之间的方位结合校友回忆和历史影像核对。七栋楼都可以进楼、上下楼。主楼前五层共有 49 间可选座的普通教室，六楼为会议区。实验楼、宿舍、食堂、半边楼、两层公厕和南端新教学楼开放主要通道和代表性房间。
 
-打开网页的 **复原档案** 可查历史图层、校友相册、视频和文字出处。晚于 2012 年的影像只用于比对。主楼每排 2＋4＋2、课桌贴墙、前后门之间有窗、中央楼梯走法来自校友回忆。每班暂排八排共 64 座。教室门、讲台和走廊参考校友补充的实拍。板书及黑板上方的校名和年份为纪念创作。南楼典型教室借用主楼布局。窗格、排数与尺寸都待照片或图纸核实。楼间距、南楼蓝色幕墙的归属、北侧立面、运动器械位置、室内陈设及绿化仍待核实。周边街区是简化背景。画面均为模型渲染。
+打开网页的 **复原档案** 可查历史图层、校友相册、视频和文字出处。晚于 2012 年的影像只用于比对。主楼每排 2＋4＋2、课桌贴墙、前后门之间有窗、中央楼梯走法来自校友回忆。每班暂排八排共 64 座。教室门、讲台和走廊参考校友补充的实拍。板书及黑板上方的校名和年份为纪念创作。南楼典型教室借用主楼布局。窗格、排数与尺寸都待照片或图纸核实。[旧校门与南楼同框的百度全景](https://j.map.baidu.com/e2/LHGM)支持南楼矩形蓝幕墙与两端竖带的归属。2012 年的墙色、精确尺寸、北楼层数、运动器械位置、室内陈设及绿化仍待核实。周边街区是简化背景。画面均为模型渲染。
 
 如果你也走过这里，欢迎在 [校友补充与纠错](https://github.com/fuyouxiang/WuWeiLiuZhong/issues/new) 留下年份、地点、朝向和公开资料链接。请勿公开他人个人信息或未经许可的人像。
 
 本仓库存放可直接访问的静态站点。第三方组件许可见 [THIRD-PARTY-NOTICES.txt](./THIRD-PARTY-NOTICES.txt)。本项目由校友发起，未经学校官方审定。
+
+## 资料与免责声明
+
+[百度全景 · 兴胜路店铺](https://j.map.baidu.com/9a/rg-M)　·　[百度全景 · 西南巷口](https://j.map.baidu.com/e5/0f-M)　·　[旧校区相册 · 巴洛克](https://www.meipian.cn/hiq5cys)　·　[搬迁通告](https://m.thepaper.cn/newsDetail_forward_7306770)　·　[大云寺古钟与钟楼](https://www.thepaper.cn/newsDetail_forward_4775651)
+
+完整线索与年份说明见网页右上角的「复原档案」。2012 年秋季图层晚于毕业季，街景不能沿西墙、南墙连续绕行。复原作品仅供校友交流，不能作为测绘图或校方记录使用。引述材料的权利归原作者或平台所有，公开站点仅列出处。非公开照片未收入站点或用作纹理。如有异议可通过上方纠错入口联系作者。

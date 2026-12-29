@@ -11,20 +11,27 @@
 <meta property="og:image:alt" content="武威六中圆顶主楼、东门、三楼教室、半边楼、南窗与操场的三维复原图"/>
 <meta name="theme-color" content="#153f38"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23163e34'/%3E%3Cpath d='M6 35h36M10 35V20h9V15h10v5h9v15M18 35V15a6 6 0 0 1 12 0v20M23 19v11M26 19v11' fill='none' stroke='%23f6d08c' stroke-width='2'/%3E%3C/svg%3E"/>
-  <script type="module" crossorigin src="./assets/index-I_1XPEXO.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-yd-Z87BY.css">
+  <script type="module" crossorigin src="./assets/index-BKTcq8o2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C3DIWCSy.css">
 </head>
 <body>
 <canvas id="view" tabindex="0" aria-label="武威六中老校区，WASD 移动，左键环视，鸟瞰时右键平移，滚轮缩放"></canvas>
 <div id="hud">
 <header><button id="home" title="返回东大门"><svg class="logo" viewBox="0 0 58 52" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M2 45h54M5 42V21h10v-5h6M53 42V21H43v-5h-6M18 42V14h4a7 7 0 0 1 14 0h4v28M22 14h14M25 15v27m8-27v27M28 32h2v9M28 19h2v9M8 26h7M8 31h7M8 36h7M43 26h7M43 31h7M43 36h7M21 19v16m16-16v16M25 14q4-13 8 0"/></svg><span><b>武威六中 <i>2012</i></b><small>甘肃 · 凉州 　老校区漫游</small></span></button>
-<nav id="tools"><button id="air" title="鸟瞰校园 (B)"></button><button id="story" title="复原档案 (I)"></button><button id="share" title="分享当前视角"></button><button id="help" title="操作说明 (?)"></button><button id="clear" title="隐藏界面 (H)"></button></nav></header>
+<nav id="modes" aria-label="漫游方式"><button id="walk" title="回到原来的步行位置 (B)"></button><button id="air" title="鸟瞰校园 (B)"></button></nav>
+<nav id="tools"><button id="story" title="复原档案 (I)"></button><button id="share" title="分享当前视角"></button><button id="help" title="操作说明 (?)"></button><button id="clear" title="隐藏界面 (H)"></button></nav></header>
+<aside id="directory" aria-label="地点导览" hidden>
+ <div class="dirHead"><h2>地点导览</h2><small></small><button id="fold" aria-label="收起地点导览"></button></div>
+ <p></p><input type="search" id="find" autocomplete="off" placeholder="搜索楼栋、班级或地点" aria-label="搜索地点">
+ <div id="areas" aria-label="区域"></div><div id="results"></div>
+</aside>
+<div id="preview" aria-live="polite" hidden></div>
 <div id="guide"></div><div id="classroom"></div><div id="observatory" aria-live="polite"></div>
 <div id="compass" aria-label="方位"><div><i>北</i><svg viewBox="0 0 40 40"><path d="M20 1 28 21 20 17 12 21Z" fill="#ffb875"/><path d="M20 39 28 19 20 23 12 19Z" fill="#fff"/></svg></div></div>
 <div id="stick" aria-label="移动摇杆"><span></span></div>
 <div id="place"><div id="loc"><span id="serial"></span><span id="area"></span></div><div class="spot"><h1 id="title"></h1><button id="prev" aria-label="上一处"></button><button id="next" aria-label="下一处"></button></div><div id="caption"></div></div>
 <div id="looking"></div>
-<div id="dock"><button id="map"></button><div id="links"></div><button id="routes"></button></div>
+<div id="dock"><button id="browse" aria-controls="directory" aria-expanded="false"></button><button id="map"></button><div id="links"></div><button id="routes"></button><button id="resume"></button></div>
 <div id="hint"></div>
 </div>
 <button id="back" aria-label="显示界面" hidden></button>
