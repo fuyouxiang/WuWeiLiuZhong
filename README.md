@@ -6,7 +6,7 @@
 
 [更新日志](https://fuyouxiang.github.io/WuWeiLiuZhong/#updates) 按北京时间倒序排列，点一条记录就能到相应的地方。东门两侧改成弧形小房，校名按照片描摹。北侧[保安室兼收发室](https://fuyouxiang.github.io/WuWeiLiuZhong/#mailroom)的转角玻璃可以看见兴胜路，室内布置为推测。
 
-本次把[旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#flag)西移到十字路，补上[一楼中央宽梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#central)两侧的扶手，并把课桌移近讲台。兴胜路和北墙外的人行道比车道高约 15 厘米，过街处有坡口。[实验楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#lab)与主楼之间按屋面影像保留原间距，补入庭院和树列。位置、株数和树种仍含推测。
+上一版把[旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#flag)西移到十字路，补上[一楼中央宽梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#central)两侧的扶手，并把课桌移近讲台。兴胜路和北墙外的人行道比车道高约 15 厘米，过街处有坡口。[实验楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#lab)与主楼之间按屋面影像保留原间距，补入庭院和树列。位置、株数和树种仍含推测。
 
 [从兴胜路的东大门出发](https://fuyouxiang.github.io/WuWeiLiuZhong/)　·　[去三楼南窗](https://fuyouxiang.github.io/WuWeiLiuZhong/#window)　·　[在操场看台上方远眺](https://fuyouxiang.github.io/WuWeiLiuZhong/#field)　·　[俯瞰校园](https://fuyouxiang.github.io/WuWeiLiuZhong/#air)
 
@@ -15,6 +15,16 @@
 从主教学楼三层西侧的教室往外看，南窗正对着[新教学楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight0)，左边是[东门](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight1)，右边是[半边楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight2)，往下能看到[升旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight3)。
 
 打开 [从东门走回教室](https://fuyouxiang.github.io/WuWeiLiuZhong/#walk-window) 或 [从主楼走到操场](https://fuyouxiang.github.io/WuWeiLiuZhong/#walk-track)，可以沿途自动漫游。
+
+## 从东门南侧看至善楼
+
+[南侧红榜](https://fuyouxiang.github.io/WuWeiLiuZhong/#southlist)旁的花栏上有一盏五球灯。隔着栏杆能看见[至善楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#zhishan)的台阶、玻璃雨棚和金字。东门另一头的[北侧红榜](https://fuyouxiang.github.io/WuWeiLiuZhong/#northlist)就在收发室窗边。两面榜都保留金色标题与分栏，省略年份和个人名单。走进东门，路南是[平时关着的大屏](https://fuyouxiang.github.io/WuWeiLiuZhong/#led)。从楼前向西看，能望见[平房和拱顶大棚](https://fuyouxiang.github.io/WuWeiLiuZhong/#westyard)。
+
+往西走到半边楼，门前有[两排宣传栏](https://fuyouxiang.github.io/WuWeiLiuZhong/#boards)。绕到北面能从[室外楼梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#fire)走上二楼、三楼。主楼[东端](https://fuyouxiang.github.io/WuWeiLiuZhong/#eastout)、[西端](https://fuyouxiang.github.io/WuWeiLiuZhong/#westout)和中央的后门都通向北院。从[蓝玻璃办公室](https://fuyouxiang.github.io/WuWeiLiuZhong/#bay)看出去是教学广场。六层收短为会议区。从[实验楼西南角](https://fuyouxiang.github.io/WuWeiLiuZhong/#labsw)看，中段高出两翼。暂按中央六层、两侧各两层试排。
+
+[四块篮球场](https://fuyouxiang.github.io/WuWeiLiuZhong/#basket)并排，唯一入口在西侧高网中间，正对公厕。宿舍东头有短隔栏。[红顶长棚](https://fuyouxiang.github.io/WuWeiLiuZhong/#stand)下与篮球场齐平。南弯道有[羽毛球场](https://fuyouxiang.github.io/WuWeiLiuZhong/#badminton)，北弯道有[跳远沙坑](https://fuyouxiang.github.io/WuWeiLiuZhong/#bars)和[铅球场](https://fuyouxiang.github.io/WuWeiLiuZhong/#shot)。沿[西侧水泥坐阶](https://fuyouxiang.github.io/WuWeiLiuZhong/#terrace)往北走，可以找到[铁皮器材房](https://fuyouxiang.github.io/WuWeiLiuZhong/#toolhouse)。
+
+校友补充了 22 张图片，部分署名「美篇 · 西凉小舟」。其中有重复画面、年份不明的照片和后期近照。按画面核对固定建筑和细节，未收录原图、人物或临时布置。宣传栏版面、花木位置、三片羽毛球场和三级坐阶均为示意。
 
 ## 回到高三8班
 
@@ -50,7 +60,7 @@
 
 实拍能辨认围栏样式、绿色踏步、墙脚和雨棚。模型按十级台阶、1.45 米高差和约 3.5 米高的围网试排。宿舍北面暂按六排窗复原，公厕内部与入口数量为推测。校友提供的照片只用于核对，未随网页发布。
 
-把[操场全景](https://fuyouxiang.github.io/WuWeiLiuZhong/#field)转到北朝上，可以核对西北侧三排楼、北墙外的树带和十字路口。两期历史图层中，最北一排明显更长。按可辨边线估读，模型的跑道外缘宽约 83 米、长约 173 米，足球场约 68 × 92 米。南弯道的三块深色矩形与红顶棚以南的篮球场分别建模。各块场地的具体用途和当年的分道数仍待核实。
+把[操场全景](https://fuyouxiang.github.io/WuWeiLiuZhong/#field)转到北朝上，可以核对西北侧三排楼、北墙外的树带和十字路口。两期历史图层中，最北一排明显更长。按可辨边线估读，模型的跑道外缘宽约 83 米、长约 173 米，足球场约 68 × 92 米。南弯道的羽毛球场保留红色塑胶。场线位置和当年的跑道分道数仍待核实。
 
 ## 怎么逛
 
@@ -59,7 +69,7 @@
 - 电脑按 **W A S D** 或方向键行走，拖动环视，按住 **Shift** 快走。**M** 打开地图，**B** 鸟瞰，**H** 隐藏界面。
 - 手机上用左下角摇杆走动，拖动画面转向。鸟瞰时单指平移，双指旋转和缩放。电脑左键拖动旋转，右键、中键或 Shift 加左键拖动平移，滚轮缩放。W 朝镜头前方移动，D 向镜头右侧移动。
 - 选择 **路线**，可以从东门一路上楼走到南窗，也可以从主楼出发，经过实验楼、食堂、宿舍和篮球场去操场。途中可以暂停或自己接着走。
-- **地图** 提供 62 个地点和 8 个鸟瞰视角。**分享视角** 可复制当前位置和朝向。若无法启用 WebGL 2，可通过地图、南窗方向键和鸟瞰按钮浏览 75 张静态渲染图。
+- **地图** 提供 77 个地点和 8 个鸟瞰视角。**分享视角** 可复制当前位置和朝向。若无法启用 WebGL 2，可通过地图、南窗方向键和鸟瞰按钮浏览 90 张静态渲染图。
 
 ## 这座校园有多接近 2012 年
 
