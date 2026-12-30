@@ -1,5 +1,9 @@
 # 武威六中 · 2012 年初夏
 
+**[校友留言与纠错](https://fuyouxiang.github.io/WuWeiLiuZhong/#wall)**　还记得教室后窗或升旗台的样子吗？在校园任一地点点「校友留言」，可以附上当时的视角，写下年份、方位和回忆。无需注册，可配三张图片。投稿会公开展示并存储于境外的 Cloudflare 服务。请遮挡人脸、联系方式等个人信息，只上传获准公开的照片。站长可回复和删除，离线文件不会自动连接留言服务。
+
+本次把[旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#flag)西移到十字路，补上[一楼中央宽梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#central)两侧的扶手，并把课桌移近讲台。兴胜路和北墙外的人行道比车道高约 15 厘米，过街处有坡口。[实验楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#lab)与主楼之间按屋面影像保留原间距，补入庭院和树列。位置、株数和树种仍含推测。
+
 [从兴胜路的东大门出发](https://fuyouxiang.github.io/WuWeiLiuZhong/)　·　[去三楼南窗](https://fuyouxiang.github.io/WuWeiLiuZhong/#window)　·　[在操场看台上方远眺](https://fuyouxiang.github.io/WuWeiLiuZhong/#field)　·　[俯瞰校园](https://fuyouxiang.github.io/WuWeiLiuZhong/#air)
 
 [![主教学楼、东门、教室、半边楼、南窗和操场的三维渲染图](./preview.jpg)](https://fuyouxiang.github.io/WuWeiLiuZhong/)
@@ -22,7 +26,7 @@
 
 ## 从教室回到街上
 
-[从讲台回看教室](https://fuyouxiang.github.io/WuWeiLiuZhong/#teacher)时，墙上有方钟、地图、通知栏和画框。横梁下是双管吊灯，靠窗一侧留有蓝窗帘。高三8班按八排试排，末排椅背离墙裙约 83 厘米，粉笔槽向外突出后，水平投影还剩约 64 厘米。这是模型中的间隔。字画、课表和板书重新绘制，教室保留日常上课时的布置。
+[从讲台回看教室](https://fuyouxiang.github.io/WuWeiLiuZhong/#teacher)时，墙上有方钟、地图、通知栏和画框。横梁下是双管吊灯，靠窗一侧留有蓝窗帘。高三8班按八排试排，末排椅背离墙裙约 1 米，粉笔槽向外突出后，水平投影还剩约 81 厘米。这是模型中的间隔。字画、课表和板书重新绘制，教室保留日常上课时的布置。
 
 [东门对街](https://fuyouxiang.github.io/WuWeiLiuZhong/#shops)临街是两段白砖拱窗店铺，巷口后面是住宅。往北走，才到斜对面的[植物园西门](https://fuyouxiang.github.io/WuWeiLiuZhong/#garden)。[北墙外](https://fuyouxiang.github.io/WuWeiLiuZhong/#northwalk)是步道、绿带和马路。厂房在[操场西侧](https://fuyouxiang.github.io/WuWeiLiuZhong/#brewery)。[古钟楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#bell)与[南侧家属院](https://fuyouxiang.github.io/WuWeiLiuZhong/#housing)可从空中看。街区按历史影像估排，建筑用途、层数、招牌和树木细节含推测。
 

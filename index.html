@@ -11,15 +11,15 @@
 <meta property="og:image:alt" content="武威六中圆顶主楼、东门、三楼教室、半边楼、南窗与操场的三维复原图"/>
 <meta name="theme-color" content="#153f38"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23163e34'/%3E%3Cpath d='M6 35h36M10 35V20h9V15h10v5h9v15M18 35V15a6 6 0 0 1 12 0v20M23 19v11M26 19v11' fill='none' stroke='%23f6d08c' stroke-width='2'/%3E%3C/svg%3E"/>
-  <script type="module" crossorigin src="./assets/index-GkSrHF8a.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C3DIWCSy.css">
+  <script type="module" crossorigin src="./assets/index-hmSHz31O.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C5JtJY-_.css">
 </head>
 <body>
 <canvas id="view" tabindex="0" aria-label="武威六中老校区，WASD 移动，左键环视，鸟瞰时右键平移，滚轮缩放"></canvas>
 <div id="hud">
 <header><button id="home" title="返回东大门"><svg class="logo" viewBox="0 0 58 52" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M2 45h54M5 42V21h10v-5h6M53 42V21H43v-5h-6M18 42V14h4a7 7 0 0 1 14 0h4v28M22 14h14M25 15v27m8-27v27M28 32h2v9M28 19h2v9M8 26h7M8 31h7M8 36h7M43 26h7M43 31h7M43 36h7M21 19v16m16-16v16M25 14q4-13 8 0"/></svg><span><b>武威六中 <i>2012</i></b><small>甘肃 · 凉州 　老校区漫游</small></span></button>
 <nav id="modes" aria-label="漫游方式"><button id="walk" title="回到原来的步行位置 (B)"></button><button id="air" title="鸟瞰校园 (B)"></button></nav>
-<nav id="tools"><button id="story" title="复原档案 (I)"></button><button id="share" title="分享当前视角"></button><button id="help" title="操作说明 (?)"></button><button id="clear" title="隐藏界面 (H)"></button></nav></header>
+<nav id="tools"><button id="alumni" aria-haspopup="dialog" aria-controls="wall" title="校友留言与纠错">校友留言</button><button id="story" title="复原档案 (I)"></button><button id="share" title="分享当前视角"></button><button id="help" title="操作说明 (?)"></button><button id="clear" title="隐藏界面 (H)"></button></nav></header>
 <aside id="directory" aria-label="地点导览" hidden>
  <div class="dirHead"><h2>地点导览</h2><small></small><button id="fold" aria-label="收起地点导览"></button></div>
  <p></p><input type="search" id="find" autocomplete="off" placeholder="搜索楼栋、班级或地点" aria-label="搜索地点">
@@ -36,6 +36,21 @@
 </div>
 <button id="back" aria-label="显示界面" hidden></button>
 <div id="toast" role="status"></div>
+<dialog id="wall" aria-labelledby="wallTitle">
+ <div class="wallHeader"><div><h2 id="wallTitle">校友留言</h2><small>一起找回记忆中的武威六中</small></div><button id="wallClose" aria-label="关闭留言墙" autofocus></button></div>
+ <div id="wallBody">
+  <nav class="wallTabs" aria-label="留言筛选"><button id="allPosts" aria-pressed="true">全部留言</button><button id="nearPosts" aria-pressed="false">当前位置</button><button id="refreshWall" aria-label="刷新留言">↻</button><a id="wallAdmin" target="_blank" rel="noopener noreferrer">站长管理 ↗</a></nav>
+  <div id="wallScroll"><div id="messages"></div><div id="feedStatus" role="status"></div><button id="morePosts" hidden>加载更早的留言</button></div>
+  <form id="compose"><fieldset id="entryFields"><div class="who"><input id="nickname" aria-label="昵称" placeholder="你的昵称" autocomplete="nickname" maxlength="48" required><label><input id="attachPlace" type="checkbox" checked>附带视角 · <span id="linkedName"></span></label></div>
+   <textarea id="memory" aria-label="留言内容" placeholder="留下你的校园记忆或纠错建议……" rows="3" required></textarea>
+   <div id="wallPreviews"></div><div id="emojiList" hidden></div>
+   <div class="composeRow"><button id="emoji" type="button" aria-expanded="false" aria-label="选择表情">😊 表情</button><button id="pickImage" type="button">＋ 图片 <small id="photoCount"></small></button><input type="file" id="wallFiles" multiple accept="image/jpeg,image/png,image/webp" hidden><small id="totalChars">0/1000</small><button id="publish" type="submit">公开发布</button></div>
+   <div id="verify" hidden></div><div id="wallNote" role="status"></div>
+   <small class="wallPolicy">留言、照片和所选视角会公开展示，存储于境外的 Cloudflare 服务。请只发布有权分享的内容，遮挡人脸、姓名和联系方式。图片最多 3 张。</small>
+  </fieldset></form>
+ </div>
+</dialog>
+<dialog id="wallImage" aria-label="图片大图"><button aria-label="关闭图片">×</button><img id="largePhoto" alt="校友照片大图"></dialog>
 <dialog id="panel"><div class="panelTitle"><h2></h2><button id="close" aria-label="关闭"></button></div><div id="content"></div></dialog>
 <dialog id="eyepiece" aria-label="月面模拟观测">
  <div class="ocularTitle"><b>月面 · 模拟观测</b><button>离开目镜　×</button></div>
