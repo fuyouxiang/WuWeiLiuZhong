@@ -1,6 +1,10 @@
 # 武威六中 · 2012 年初夏
 
-**[校友留言与纠错](https://fuyouxiang.github.io/WuWeiLiuZhong/#wall)**　还记得教室后窗或升旗台的样子吗？在校园任一地点点「校友留言」，可以附上当时的视角，写下年份、方位和回忆。无需注册，可配三张图片。投稿会公开展示并存储于境外的 Cloudflare 服务。请遮挡人脸、联系方式等个人信息，只上传获准公开的照片。站长可回复和删除，离线文件不会自动连接留言服务。
+**[校友留言](https://fuyouxiang.github.io/WuWeiLiuZhong/#wall)**　时间久了，当年的照片和图纸有限，校园里还有不少细节没还原好。哪里和记忆里不一样，可以直接指出来。说位置时尽量写清东、西、南、北，比如“球顶楼西边，往北去食堂的路上有几间平房”。老照片可以上传，相关帖子或视频也可以贴链接，方便后续查证。
+
+不用注册，可带上当前校园视角和最多三张图片。留言会公开展示，存储在境外的 Cloudflare 服务。请只发有权公开的内容，遮挡人脸、姓名和联系方式。离线版不会自动连接留言服务。
+
+[更新日志](https://fuyouxiang.github.io/WuWeiLiuZhong/#updates) 按北京时间倒序排列，点一条记录就能到相应的地方。东门两侧改成弧形小房，校名按照片描摹。北侧[保安室兼收发室](https://fuyouxiang.github.io/WuWeiLiuZhong/#mailroom)的转角玻璃可以看见兴胜路，室内布置为推测。
 
 本次把[旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#flag)西移到十字路，补上[一楼中央宽梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#central)两侧的扶手，并把课桌移近讲台。兴胜路和北墙外的人行道比车道高约 15 厘米，过街处有坡口。[实验楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#lab)与主楼之间按屋面影像保留原间距，补入庭院和树列。位置、株数和树种仍含推测。
 
@@ -8,7 +12,7 @@
 
 [![主教学楼、东门、教室、半边楼、南窗和操场的三维渲染图](./preview.jpg)](https://fuyouxiang.github.io/WuWeiLiuZhong/)
 
-一位 2006 年入学、2012 年毕业的校友，想再从主教学楼三层西侧的教室往外看一眼。南窗正对着[新教学楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight0)，左边是[东门](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight1)，右边是[半边楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight2)，往下能看到[升旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight3)。
+从主教学楼三层西侧的教室往外看，南窗正对着[新教学楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight0)，左边是[东门](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight1)，右边是[半边楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight2)，往下能看到[升旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#sight3)。
 
 打开 [从东门走回教室](https://fuyouxiang.github.io/WuWeiLiuZhong/#walk-window) 或 [从主楼走到操场](https://fuyouxiang.github.io/WuWeiLiuZhong/#walk-track)，可以沿途自动漫游。
 
@@ -55,7 +59,7 @@
 - 电脑按 **W A S D** 或方向键行走，拖动环视，按住 **Shift** 快走。**M** 打开地图，**B** 鸟瞰，**H** 隐藏界面。
 - 手机上用左下角摇杆走动，拖动画面转向。鸟瞰时单指平移，双指旋转和缩放。电脑左键拖动旋转，右键、中键或 Shift 加左键拖动平移，滚轮缩放。W 朝镜头前方移动，D 向镜头右侧移动。
 - 选择 **路线**，可以从东门一路上楼走到南窗，也可以从主楼出发，经过实验楼、食堂、宿舍和篮球场去操场。途中可以暂停或自己接着走。
-- **地图** 提供 61 个地点和 8 个鸟瞰视角。**分享视角** 可复制当前位置和朝向。若无法启用 WebGL 2，可通过地图、南窗方向键和鸟瞰按钮浏览 74 张静态渲染图。
+- **地图** 提供 62 个地点和 8 个鸟瞰视角。**分享视角** 可复制当前位置和朝向。若无法启用 WebGL 2，可通过地图、南窗方向键和鸟瞰按钮浏览 75 张静态渲染图。
 
 ## 这座校园有多接近 2012 年
 
@@ -63,7 +67,7 @@
 
 打开网页的 **复原档案** 可查历史图层、校友相册、视频和文字出处。晚于 2012 年的影像只用于比对。主楼每排 2＋4＋2、课桌贴墙、前后门之间有窗、中央楼梯走法来自校友回忆。每班暂排八排共 64 座。教室门、讲台和走廊参考校友补充的实拍。板书及黑板上方的校名和年份为纪念创作。南楼典型教室借用主楼布局。窗格、排数与尺寸都待照片或图纸核实。[旧校门与南楼同框的百度全景](https://j.map.baidu.com/e2/LHGM)支持南楼矩形蓝幕墙与两端竖带的归属。2012 年的墙色、精确尺寸、北楼层数、运动器械位置、室内陈设及绿化仍待核实。周边街区是简化背景。画面均为模型渲染。
 
-如果你也走过这里，欢迎在 [校友补充与纠错](https://github.com/fuyouxiang/WuWeiLiuZhong/issues/new) 留下年份、地点、朝向和公开资料链接。请勿公开他人个人信息或未经许可的人像。
+在 [校友留言](https://fuyouxiang.github.io/WuWeiLiuZhong/#wall) 或 [GitHub Issues](https://github.com/fuyouxiang/WuWeiLiuZhong/issues/new) 可以补充年份、地点、朝向和公开资料链接。请勿公开他人个人信息或未经许可的人像。
 
 本仓库存放可直接访问的静态站点。第三方组件许可见 [THIRD-PARTY-NOTICES.txt](./THIRD-PARTY-NOTICES.txt)。本项目由校友发起，未经学校官方审定。
 
