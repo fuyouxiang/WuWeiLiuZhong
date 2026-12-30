@@ -4,7 +4,7 @@
 
 不用注册，可带上当前校园视角和最多三张图片。留言会公开展示，存储在境外的 Cloudflare 服务。请只发有权公开的内容，遮挡人脸、姓名和联系方式。离线版不会自动连接留言服务。
 
-[更新日志](https://fuyouxiang.github.io/WuWeiLiuZhong/#updates) 按北京时间倒序排列，点一条记录就能到相应的地方。东门两侧改成弧形小房，校名按照片描摹。北侧[保安室兼收发室](https://fuyouxiang.github.io/WuWeiLiuZhong/#mailroom)的转角玻璃可以看见兴胜路，室内布置为推测。
+[更新日志](https://fuyouxiang.github.io/WuWeiLiuZhong/#updates) 按北京时间倒序排列，点一条记录就能到相应的地方。[从正上方看东门](https://fuyouxiang.github.io/WuWeiLiuZhong/#gateplan)，两道花栏向西收进，围出梯形入口。两间小房是矩形，靠门洞的一角转成圆弧，缩小后的喜榜嵌在临街的直墙上。校名按照片描摹。北侧[保安室兼收发室](https://fuyouxiang.github.io/WuWeiLiuZhong/#mailroom)的转角玻璃可以看见兴胜路，室内布置为推测。
 
 上一版把[旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#flag)西移到十字路，补上[一楼中央宽梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#central)两侧的扶手，并把课桌移近讲台。兴胜路和北墙外的人行道比车道高约 15 厘米，过街处有坡口。[实验楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#lab)与主楼之间按屋面影像保留原间距，补入庭院和树列。位置、株数和树种仍含推测。
 
