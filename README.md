@@ -1,12 +1,18 @@
 # 武威六中 · 2012 年初夏
 
+<!-- production -->
+**[重建一座记忆中的校园](https://fuyouxiang.github.io/WuWeiLiuZhong/#making)**　GPT-6.3 Astra 参与复原。历时约 70 小时，累计 6,521 字人工提示与校准、665 次网络检索、12 次公开改版。
+
+截至 v1.6.3（北京时间 2026-12-31 10:14），累计 400,778,140 Token。全部输入按无缓存价格估算约 US$3,264.75，向上取整到千美元的预算为 **US$4,000**，仅供估算。计算方法和资料统计见海报下方的「查看制作详情」。
+<!-- /production -->
+
 **[校友留言](https://fuyouxiang.github.io/WuWeiLiuZhong/#wall)**　时间久了，当年的照片和图纸有限，校园里还有不少细节没还原好。哪里和记忆里不一样，可以直接指出来。说位置时尽量写清东、西、南、北，比如“球顶楼西边，往北去食堂的路上有几间平房”。老照片可以上传，相关帖子或视频也可以贴链接，方便后续查证。
 
 不用注册，可带上当前校园视角和最多三张图片。留言会公开展示，存储在境外的 Cloudflare 服务。请只发有权公开的内容，遮挡人脸、姓名和联系方式。离线版不会自动连接留言服务。
 
-[更新日志](https://fuyouxiang.github.io/WuWeiLiuZhong/#updates) 按北京时间倒序排列，点一条记录就能到相应的地方。[从正上方看东门](https://fuyouxiang.github.io/WuWeiLiuZhong/#gateplan)，两道花栏向西收进，围出梯形入口。两间小房是矩形，靠门洞的一角转成圆弧，缩小后的喜榜嵌在临街的直墙上。校名按照片描摹。北侧[保安室兼收发室](https://fuyouxiang.github.io/WuWeiLiuZhong/#mailroom)的转角玻璃可以看见兴胜路，室内布置为推测。
+[更新日志](https://fuyouxiang.github.io/WuWeiLiuZhong/#updates) 按北京时间倒序排列，点一条记录就能查看对应内容。[从正上方看东门](https://fuyouxiang.github.io/WuWeiLiuZhong/#gateplan)，两道花栏向西收进，围出梯形入口。两间小房是矩形，靠门洞的一角转成圆弧，缩小后的喜榜嵌在临街的直墙上。校名按照片描摹。北侧[保安室兼收发室](https://fuyouxiang.github.io/WuWeiLiuZhong/#mailroom)的转角玻璃可以看见兴胜路，室内布置为推测。
 
-上一版把[旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#flag)西移到十字路，补上[一楼中央宽梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#central)两侧的扶手，并把课桌移近讲台。兴胜路和北墙外的人行道比车道高约 15 厘米，过街处有坡口。[实验楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#lab)与主楼之间按屋面影像保留原间距，补入庭院和树列。位置、株数和树种仍含推测。
+v1.6.0 把[旗台](https://fuyouxiang.github.io/WuWeiLiuZhong/#flag)西移到十字路，补上[一楼中央宽梯](https://fuyouxiang.github.io/WuWeiLiuZhong/#central)两侧的扶手，并把课桌移近讲台。兴胜路和北墙外的人行道比车道高约 15 厘米，过街处有坡口。[实验楼](https://fuyouxiang.github.io/WuWeiLiuZhong/#lab)与主楼之间按屋面影像保留原间距，补入庭院和树列。位置、株数和树种仍含推测。
 
 [从兴胜路的东大门出发](https://fuyouxiang.github.io/WuWeiLiuZhong/)　·　[去三楼南窗](https://fuyouxiang.github.io/WuWeiLiuZhong/#window)　·　[在操场看台上方远眺](https://fuyouxiang.github.io/WuWeiLiuZhong/#field)　·　[俯瞰校园](https://fuyouxiang.github.io/WuWeiLiuZhong/#air)
 
